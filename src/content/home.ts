@@ -55,6 +55,13 @@ export const method = [
 
 export const experience = [
   {
+    year: "Ongoing",
+    company: "Independent",
+    role: "Prompt engineer · personal work",
+    detail: "Prompt design and iteration for LLM applications, from system prompts to tool calling.",
+    href: null,
+  },
+  {
     year: "2026",
     company: "Capgemini Engineering",
     role: "AI/RAG platform · PFE",
